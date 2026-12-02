@@ -101,6 +101,7 @@ I built this repository to:
 | [0142-linked-list-cycle-ii](https://github.com/shreyaslarer/dsapractise/tree/main/0142-linked-list-cycle-ii/) | Medium |
 | [0160-intersection-of-two-linked-lists](https://github.com/shreyaslarer/dsapractise/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0169-majority-element](https://github.com/shreyaslarer/dsapractise/tree/main/0169-majority-element/) | Easy |
+| [0202-happy-number](https://github.com/shreyaslarer/dsapractise/tree/main/0202-happy-number/) | Easy |
 | [0229-majority-element-ii](https://github.com/shreyaslarer/dsapractise/tree/main/0229-majority-element-ii/) | Medium |
 | [0438-find-all-anagrams-in-a-string](https://github.com/shreyaslarer/dsapractise/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
 | [0560-subarray-sum-equals-k](https://github.com/shreyaslarer/dsapractise/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -142,6 +143,7 @@ I built this repository to:
 | [0160-intersection-of-two-linked-lists](https://github.com/shreyaslarer/dsapractise/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/shreyaslarer/dsapractise/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
 | [0189-rotate-array](https://github.com/shreyaslarer/dsapractise/tree/main/0189-rotate-array/) | Medium |
+| [0202-happy-number](https://github.com/shreyaslarer/dsapractise/tree/main/0202-happy-number/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/shreyaslarer/dsapractise/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0283-move-zeroes](https://github.com/shreyaslarer/dsapractise/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/shreyaslarer/dsapractise/tree/main/0287-find-the-duplicate-number/) | Medium |
@@ -190,6 +192,7 @@ I built this repository to:
 | [0050-powx-n](https://github.com/shreyaslarer/dsapractise/tree/main/0050-powx-n/) | Medium |
 | [0069-sqrtx](https://github.com/shreyaslarer/dsapractise/tree/main/0069-sqrtx/) | Easy |
 | [0189-rotate-array](https://github.com/shreyaslarer/dsapractise/tree/main/0189-rotate-array/) | Medium |
+| [0202-happy-number](https://github.com/shreyaslarer/dsapractise/tree/main/0202-happy-number/) | Easy |
 | [2965-find-missing-and-repeated-values](https://github.com/shreyaslarer/dsapractise/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -245,6 +248,7 @@ I built this repository to:
 | ------- | ------- |
 | [0141-linked-list-cycle](https://github.com/shreyaslarer/dsapractise/tree/main/0141-linked-list-cycle/) | Easy |
 | [0142-linked-list-cycle-ii](https://github.com/shreyaslarer/dsapractise/tree/main/0142-linked-list-cycle-ii/) | Medium |
+| [0202-happy-number](https://github.com/shreyaslarer/dsapractise/tree/main/0202-happy-number/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
 | ------- | ------- |
