@@ -1,483 +1,128 @@
-# DSA Practice Tracker
+<div align="center">
 
-This repository contains small C++ programs for basic data-structure and sorting practice.
+# Data Structures & Algorithms
 
-It is also a structured repository for my **Data Structures and Algorithms** practice, maintained for interview preparation and problem-solving improvement.
+**A practical, topic-wise record of my problem-solving journey in C++.**
 
-## Files included
-- `quicksort.cpp`
-- `mergesort.cpp`
-- `bubblesort.cpp`
-- `insertionsort.cpp`
-- `selectionsort.cpp`
-- `hashing.cpp`
-- `charhashing.cpp`
-- `mapcharfreq.cpp`
-- `mapintfreq.cpp`
-- `learn.cpp`
-- `ld.cpp`
+[![Language](https://img.shields.io/badge/language-C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)](https://isocpp.org/)
+[![LeetCode solutions](https://img.shields.io/badge/LeetCode-97%20solutions-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://github.com/shreyaslarer/dsapractise/tree/main)
+[![Practice](https://img.shields.io/badge/focus-DSA%20%7C%20problem%20solving-6C63FF?style=for-the-badge)](https://github.com/shreyaslarer/dsapractise)
 
-## Why this repository?
+</div>
 
-I built this repository to:
+This repository brings together focused implementations of data structures, algorithms, and coding problems. Solutions are organized so I can revisit the reasoning, strengthen core patterns, and build consistency for technical interviews.
 
-- Practice DSA consistently
-- Strengthen core problem-solving patterns
-- Track progress topic-wise
-- Prepare for coding interviews with optimized solutions
+> **Progress snapshot:** 97 numbered LeetCode solution folders are currently tracked in this repository. The index below reflects the committed practice set, alongside the additional topic exercises and notes.
 
-## What you will find here
+## At a glance
 
-- Topic-wise problem organization
-- Clean and readable code
-- Multiple approaches where relevant
-- Time and space complexity notes
-- Regular updates as I solve new problems
+| Practice area | Topics represented |
+| --- | --- |
+| **Problem-solving patterns** | Arrays, hashing, two pointers, sliding window, prefix sums, binary search, sorting, greedy, backtracking |
+| **Data structures** | Linked lists, stacks, queues, trees, binary search trees, hash maps |
+| **Additional foundations** | Matrices, strings, recursion, math, bit manipulation, object-oriented programming |
+| **Solutions** | 97 numbered C++ problems, with per-problem notes in their folders |
 
-## Profile
+## Learning map
 
-- GitHub: [shreyaslarer](https://github.com/shreyaslarer)
+The topics below are based on the solutions and practice files currently in the repository. Some problems appear in more than one topic because they combine multiple patterns.
 
-<!---LeetCode Topics Start-->
-# LeetCode Topics
-## Array
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0001-two-sum](https://github.com/shreyaslarer/dsapractise/tree/main/0001-two-sum/) | Easy |
-| [0011-container-with-most-water](https://github.com/shreyaslarer/dsapractise/tree/main/0011-container-with-most-water/) | Medium |
-| [0015-3sum](https://github.com/shreyaslarer/dsapractise/tree/main/0015-3sum/) | Medium |
-| [0018-4sum](https://github.com/shreyaslarer/dsapractise/tree/main/0018-4sum/) | Medium |
-| [0026-remove-duplicates-from-sorted-array](https://github.com/shreyaslarer/dsapractise/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
-| [0031-next-permutation](https://github.com/shreyaslarer/dsapractise/tree/main/0031-next-permutation/) | Medium |
-| [0033-search-in-rotated-sorted-array](https://github.com/shreyaslarer/dsapractise/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
-| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/shreyaslarer/dsapractise/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
-| [0035-search-insert-position](https://github.com/shreyaslarer/dsapractise/tree/main/0035-search-insert-position/) | Easy |
-| [0042-trapping-rain-water](https://github.com/shreyaslarer/dsapractise/tree/main/0042-trapping-rain-water/) | Hard |
-| [0046-permutations](https://github.com/shreyaslarer/dsapractise/tree/main/0046-permutations/) | Medium |
-| [0048-rotate-image](https://github.com/shreyaslarer/dsapractise/tree/main/0048-rotate-image/) | Medium |
-| [0053-maximum-subarray](https://github.com/shreyaslarer/dsapractise/tree/main/0053-maximum-subarray/) | Medium |
-| [0055-jump-game](https://github.com/shreyaslarer/dsapractise/tree/main/0055-jump-game/) | Medium |
-| [0057-insert-interval](https://github.com/shreyaslarer/dsapractise/tree/main/0057-insert-interval/) | Medium |
-| [0073-set-matrix-zeroes](https://github.com/shreyaslarer/dsapractise/tree/main/0073-set-matrix-zeroes/) | Medium |
-| [0074-search-a-2d-matrix](https://github.com/shreyaslarer/dsapractise/tree/main/0074-search-a-2d-matrix/) | Medium |
-| [0075-sort-colors](https://github.com/shreyaslarer/dsapractise/tree/main/0075-sort-colors/) | Medium |
-| [0084-largest-rectangle-in-histogram](https://github.com/shreyaslarer/dsapractise/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
-| [0088-merge-sorted-array](https://github.com/shreyaslarer/dsapractise/tree/main/0088-merge-sorted-array/) | Easy |
-| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
-| [0118-pascals-triangle](https://github.com/shreyaslarer/dsapractise/tree/main/0118-pascals-triangle/) | Easy |
-| [0121-best-time-to-buy-and-sell-stock](https://github.com/shreyaslarer/dsapractise/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
-| [0128-longest-consecutive-sequence](https://github.com/shreyaslarer/dsapractise/tree/main/0128-longest-consecutive-sequence/) | Medium |
-| [0153-find-minimum-in-rotated-sorted-array](https://github.com/shreyaslarer/dsapractise/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
-| [0162-find-peak-element](https://github.com/shreyaslarer/dsapractise/tree/main/0162-find-peak-element/) | Medium |
-| [0167-two-sum-ii-input-array-is-sorted](https://github.com/shreyaslarer/dsapractise/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
-| [0169-majority-element](https://github.com/shreyaslarer/dsapractise/tree/main/0169-majority-element/) | Easy |
-| [0189-rotate-array](https://github.com/shreyaslarer/dsapractise/tree/main/0189-rotate-array/) | Medium |
-| [0209-minimum-size-subarray-sum](https://github.com/shreyaslarer/dsapractise/tree/main/0209-minimum-size-subarray-sum/) | Medium |
-| [0229-majority-element-ii](https://github.com/shreyaslarer/dsapractise/tree/main/0229-majority-element-ii/) | Medium |
-| [0238-product-of-array-except-self](https://github.com/shreyaslarer/dsapractise/tree/main/0238-product-of-array-except-self/) | Medium |
-| [0239-sliding-window-maximum](https://github.com/shreyaslarer/dsapractise/tree/main/0239-sliding-window-maximum/) | Hard |
-| [0283-move-zeroes](https://github.com/shreyaslarer/dsapractise/tree/main/0283-move-zeroes/) | Easy |
-| [0287-find-the-duplicate-number](https://github.com/shreyaslarer/dsapractise/tree/main/0287-find-the-duplicate-number/) | Medium |
-| [0455-assign-cookies](https://github.com/shreyaslarer/dsapractise/tree/main/0455-assign-cookies/) | Easy |
-| [0485-max-consecutive-ones](https://github.com/shreyaslarer/dsapractise/tree/main/0485-max-consecutive-ones/) | Easy |
-| [0503-next-greater-element-ii](https://github.com/shreyaslarer/dsapractise/tree/main/0503-next-greater-element-ii/) | Medium |
-| [0523-continuous-subarray-sum](https://github.com/shreyaslarer/dsapractise/tree/main/0523-continuous-subarray-sum/) | Medium |
-| [0540-single-element-in-a-sorted-array](https://github.com/shreyaslarer/dsapractise/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
-| [0560-subarray-sum-equals-k](https://github.com/shreyaslarer/dsapractise/tree/main/0560-subarray-sum-equals-k/) | Medium |
-| [0704-binary-search](https://github.com/shreyaslarer/dsapractise/tree/main/0704-binary-search/) | Easy |
-| [0713-subarray-product-less-than-k](https://github.com/shreyaslarer/dsapractise/tree/main/0713-subarray-product-less-than-k/) | Medium |
-| [0724-find-pivot-index](https://github.com/shreyaslarer/dsapractise/tree/main/0724-find-pivot-index/) | Easy |
-| [0735-asteroid-collision](https://github.com/shreyaslarer/dsapractise/tree/main/0735-asteroid-collision/) | Medium |
-| [0860-lemonade-change](https://github.com/shreyaslarer/dsapractise/tree/main/0860-lemonade-change/) | Easy |
-| [0904-fruit-into-baskets](https://github.com/shreyaslarer/dsapractise/tree/main/0904-fruit-into-baskets/) | Medium |
-| [0992-subarrays-with-k-different-integers](https://github.com/shreyaslarer/dsapractise/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
-| [0994-rotting-oranges](https://github.com/shreyaslarer/dsapractise/tree/main/0994-rotting-oranges/) | Medium |
-| [1004-max-consecutive-ones-iii](https://github.com/shreyaslarer/dsapractise/tree/main/1004-max-consecutive-ones-iii/) | Medium |
-| [2965-find-missing-and-repeated-values](https://github.com/shreyaslarer/dsapractise/tree/main/2965-find-missing-and-repeated-values/) | Easy |
-## Hash Table
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0001-two-sum](https://github.com/shreyaslarer/dsapractise/tree/main/0001-two-sum/) | Easy |
-| [0003-longest-substring-without-repeating-characters](https://github.com/shreyaslarer/dsapractise/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
-| [0073-set-matrix-zeroes](https://github.com/shreyaslarer/dsapractise/tree/main/0073-set-matrix-zeroes/) | Medium |
-| [0128-longest-consecutive-sequence](https://github.com/shreyaslarer/dsapractise/tree/main/0128-longest-consecutive-sequence/) | Medium |
-| [0141-linked-list-cycle](https://github.com/shreyaslarer/dsapractise/tree/main/0141-linked-list-cycle/) | Easy |
-| [0142-linked-list-cycle-ii](https://github.com/shreyaslarer/dsapractise/tree/main/0142-linked-list-cycle-ii/) | Medium |
-| [0160-intersection-of-two-linked-lists](https://github.com/shreyaslarer/dsapractise/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
-| [0169-majority-element](https://github.com/shreyaslarer/dsapractise/tree/main/0169-majority-element/) | Easy |
-| [0202-happy-number](https://github.com/shreyaslarer/dsapractise/tree/main/0202-happy-number/) | Easy |
-| [0229-majority-element-ii](https://github.com/shreyaslarer/dsapractise/tree/main/0229-majority-element-ii/) | Medium |
-| [0438-find-all-anagrams-in-a-string](https://github.com/shreyaslarer/dsapractise/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
-| [0523-continuous-subarray-sum](https://github.com/shreyaslarer/dsapractise/tree/main/0523-continuous-subarray-sum/) | Medium |
-| [0560-subarray-sum-equals-k](https://github.com/shreyaslarer/dsapractise/tree/main/0560-subarray-sum-equals-k/) | Medium |
-| [0904-fruit-into-baskets](https://github.com/shreyaslarer/dsapractise/tree/main/0904-fruit-into-baskets/) | Medium |
-| [0992-subarrays-with-k-different-integers](https://github.com/shreyaslarer/dsapractise/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
-| [2965-find-missing-and-repeated-values](https://github.com/shreyaslarer/dsapractise/tree/main/2965-find-missing-and-repeated-values/) | Easy |
-## Matrix
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0048-rotate-image](https://github.com/shreyaslarer/dsapractise/tree/main/0048-rotate-image/) | Medium |
-| [0073-set-matrix-zeroes](https://github.com/shreyaslarer/dsapractise/tree/main/0073-set-matrix-zeroes/) | Medium |
-| [0074-search-a-2d-matrix](https://github.com/shreyaslarer/dsapractise/tree/main/0074-search-a-2d-matrix/) | Medium |
-| [0994-rotting-oranges](https://github.com/shreyaslarer/dsapractise/tree/main/0994-rotting-oranges/) | Medium |
-| [2965-find-missing-and-repeated-values](https://github.com/shreyaslarer/dsapractise/tree/main/2965-find-missing-and-repeated-values/) | Easy |
-## Dynamic Programming
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0032-longest-valid-parentheses](https://github.com/shreyaslarer/dsapractise/tree/main/0032-longest-valid-parentheses/) | Hard |
-| [0042-trapping-rain-water](https://github.com/shreyaslarer/dsapractise/tree/main/0042-trapping-rain-water/) | Hard |
-| [0053-maximum-subarray](https://github.com/shreyaslarer/dsapractise/tree/main/0053-maximum-subarray/) | Medium |
-| [0055-jump-game](https://github.com/shreyaslarer/dsapractise/tree/main/0055-jump-game/) | Medium |
-| [0118-pascals-triangle](https://github.com/shreyaslarer/dsapractise/tree/main/0118-pascals-triangle/) | Easy |
-| [0121-best-time-to-buy-and-sell-stock](https://github.com/shreyaslarer/dsapractise/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
-| [0131-palindrome-partitioning](https://github.com/shreyaslarer/dsapractise/tree/main/0131-palindrome-partitioning/) | Medium |
-| [0647-palindromic-substrings](https://github.com/shreyaslarer/dsapractise/tree/main/0647-palindromic-substrings/) | Medium |
-| [0678-valid-parenthesis-string](https://github.com/shreyaslarer/dsapractise/tree/main/0678-valid-parenthesis-string/) | Medium |
-## Two Pointers
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0011-container-with-most-water](https://github.com/shreyaslarer/dsapractise/tree/main/0011-container-with-most-water/) | Medium |
-| [0015-3sum](https://github.com/shreyaslarer/dsapractise/tree/main/0015-3sum/) | Medium |
-| [0018-4sum](https://github.com/shreyaslarer/dsapractise/tree/main/0018-4sum/) | Medium |
-| [0019-remove-nth-node-from-end-of-list](https://github.com/shreyaslarer/dsapractise/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
-| [0026-remove-duplicates-from-sorted-array](https://github.com/shreyaslarer/dsapractise/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
-| [0031-next-permutation](https://github.com/shreyaslarer/dsapractise/tree/main/0031-next-permutation/) | Medium |
-| [0042-trapping-rain-water](https://github.com/shreyaslarer/dsapractise/tree/main/0042-trapping-rain-water/) | Hard |
-| [0061-rotate-list](https://github.com/shreyaslarer/dsapractise/tree/main/0061-rotate-list/) | Medium |
-| [0075-sort-colors](https://github.com/shreyaslarer/dsapractise/tree/main/0075-sort-colors/) | Medium |
-| [0088-merge-sorted-array](https://github.com/shreyaslarer/dsapractise/tree/main/0088-merge-sorted-array/) | Easy |
-| [0125-valid-palindrome](https://github.com/shreyaslarer/dsapractise/tree/main/0125-valid-palindrome/) | Easy |
-| [0141-linked-list-cycle](https://github.com/shreyaslarer/dsapractise/tree/main/0141-linked-list-cycle/) | Easy |
-| [0142-linked-list-cycle-ii](https://github.com/shreyaslarer/dsapractise/tree/main/0142-linked-list-cycle-ii/) | Medium |
-| [0160-intersection-of-two-linked-lists](https://github.com/shreyaslarer/dsapractise/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
-| [0167-two-sum-ii-input-array-is-sorted](https://github.com/shreyaslarer/dsapractise/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
-| [0189-rotate-array](https://github.com/shreyaslarer/dsapractise/tree/main/0189-rotate-array/) | Medium |
-| [0202-happy-number](https://github.com/shreyaslarer/dsapractise/tree/main/0202-happy-number/) | Easy |
-| [0234-palindrome-linked-list](https://github.com/shreyaslarer/dsapractise/tree/main/0234-palindrome-linked-list/) | Easy |
-| [0283-move-zeroes](https://github.com/shreyaslarer/dsapractise/tree/main/0283-move-zeroes/) | Easy |
-| [0287-find-the-duplicate-number](https://github.com/shreyaslarer/dsapractise/tree/main/0287-find-the-duplicate-number/) | Medium |
-| [0455-assign-cookies](https://github.com/shreyaslarer/dsapractise/tree/main/0455-assign-cookies/) | Easy |
-| [0647-palindromic-substrings](https://github.com/shreyaslarer/dsapractise/tree/main/0647-palindromic-substrings/) | Medium |
-| [0680-valid-palindrome-ii](https://github.com/shreyaslarer/dsapractise/tree/main/0680-valid-palindrome-ii/) | Easy |
-| [0876-middle-of-the-linked-list](https://github.com/shreyaslarer/dsapractise/tree/main/0876-middle-of-the-linked-list/) | Easy |
-## Sorting
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0015-3sum](https://github.com/shreyaslarer/dsapractise/tree/main/0015-3sum/) | Medium |
-| [0018-4sum](https://github.com/shreyaslarer/dsapractise/tree/main/0018-4sum/) | Medium |
-| [0075-sort-colors](https://github.com/shreyaslarer/dsapractise/tree/main/0075-sort-colors/) | Medium |
-| [0088-merge-sorted-array](https://github.com/shreyaslarer/dsapractise/tree/main/0088-merge-sorted-array/) | Easy |
-| [0169-majority-element](https://github.com/shreyaslarer/dsapractise/tree/main/0169-majority-element/) | Easy |
-| [0229-majority-element-ii](https://github.com/shreyaslarer/dsapractise/tree/main/0229-majority-element-ii/) | Medium |
-| [0455-assign-cookies](https://github.com/shreyaslarer/dsapractise/tree/main/0455-assign-cookies/) | Easy |
-## Divide and Conquer
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0053-maximum-subarray](https://github.com/shreyaslarer/dsapractise/tree/main/0053-maximum-subarray/) | Medium |
-| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
-| [0169-majority-element](https://github.com/shreyaslarer/dsapractise/tree/main/0169-majority-element/) | Easy |
-## Binary Search
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0033-search-in-rotated-sorted-array](https://github.com/shreyaslarer/dsapractise/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
-| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/shreyaslarer/dsapractise/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
-| [0035-search-insert-position](https://github.com/shreyaslarer/dsapractise/tree/main/0035-search-insert-position/) | Easy |
-| [0069-sqrtx](https://github.com/shreyaslarer/dsapractise/tree/main/0069-sqrtx/) | Easy |
-| [0074-search-a-2d-matrix](https://github.com/shreyaslarer/dsapractise/tree/main/0074-search-a-2d-matrix/) | Medium |
-| [0153-find-minimum-in-rotated-sorted-array](https://github.com/shreyaslarer/dsapractise/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
-| [0162-find-peak-element](https://github.com/shreyaslarer/dsapractise/tree/main/0162-find-peak-element/) | Medium |
-| [0167-two-sum-ii-input-array-is-sorted](https://github.com/shreyaslarer/dsapractise/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
-| [0209-minimum-size-subarray-sum](https://github.com/shreyaslarer/dsapractise/tree/main/0209-minimum-size-subarray-sum/) | Medium |
-| [0287-find-the-duplicate-number](https://github.com/shreyaslarer/dsapractise/tree/main/0287-find-the-duplicate-number/) | Medium |
-| [0540-single-element-in-a-sorted-array](https://github.com/shreyaslarer/dsapractise/tree/main/0540-single-element-in-a-sorted-array/) | Medium |
-| [0704-binary-search](https://github.com/shreyaslarer/dsapractise/tree/main/0704-binary-search/) | Easy |
-| [0713-subarray-product-less-than-k](https://github.com/shreyaslarer/dsapractise/tree/main/0713-subarray-product-less-than-k/) | Medium |
-| [1004-max-consecutive-ones-iii](https://github.com/shreyaslarer/dsapractise/tree/main/1004-max-consecutive-ones-iii/) | Medium |
-## Math
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0002-add-two-numbers](https://github.com/shreyaslarer/dsapractise/tree/main/0002-add-two-numbers/) | Medium |
-| [0048-rotate-image](https://github.com/shreyaslarer/dsapractise/tree/main/0048-rotate-image/) | Medium |
-| [0050-powx-n](https://github.com/shreyaslarer/dsapractise/tree/main/0050-powx-n/) | Medium |
-| [0069-sqrtx](https://github.com/shreyaslarer/dsapractise/tree/main/0069-sqrtx/) | Easy |
-| [0189-rotate-array](https://github.com/shreyaslarer/dsapractise/tree/main/0189-rotate-array/) | Medium |
-| [0202-happy-number](https://github.com/shreyaslarer/dsapractise/tree/main/0202-happy-number/) | Easy |
-| [0523-continuous-subarray-sum](https://github.com/shreyaslarer/dsapractise/tree/main/0523-continuous-subarray-sum/) | Medium |
-| [2965-find-missing-and-repeated-values](https://github.com/shreyaslarer/dsapractise/tree/main/2965-find-missing-and-repeated-values/) | Easy |
-## Bit Manipulation
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0287-find-the-duplicate-number](https://github.com/shreyaslarer/dsapractise/tree/main/0287-find-the-duplicate-number/) | Medium |
-## Recursion
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0002-add-two-numbers](https://github.com/shreyaslarer/dsapractise/tree/main/0002-add-two-numbers/) | Medium |
-| [0021-merge-two-sorted-lists](https://github.com/shreyaslarer/dsapractise/tree/main/0021-merge-two-sorted-lists/) | Easy |
-| [0025-reverse-nodes-in-k-group](https://github.com/shreyaslarer/dsapractise/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
-| [0050-powx-n](https://github.com/shreyaslarer/dsapractise/tree/main/0050-powx-n/) | Medium |
-| [0206-reverse-linked-list](https://github.com/shreyaslarer/dsapractise/tree/main/0206-reverse-linked-list/) | Easy |
-| [0234-palindrome-linked-list](https://github.com/shreyaslarer/dsapractise/tree/main/0234-palindrome-linked-list/) | Easy |
-## Counting
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0169-majority-element](https://github.com/shreyaslarer/dsapractise/tree/main/0169-majority-element/) | Easy |
-| [0229-majority-element-ii](https://github.com/shreyaslarer/dsapractise/tree/main/0229-majority-element-ii/) | Medium |
-| [0992-subarrays-with-k-different-integers](https://github.com/shreyaslarer/dsapractise/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
-## Union-Find
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0128-longest-consecutive-sequence](https://github.com/shreyaslarer/dsapractise/tree/main/0128-longest-consecutive-sequence/) | Medium |
-## Prefix Sum
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0209-minimum-size-subarray-sum](https://github.com/shreyaslarer/dsapractise/tree/main/0209-minimum-size-subarray-sum/) | Medium |
-| [0238-product-of-array-except-self](https://github.com/shreyaslarer/dsapractise/tree/main/0238-product-of-array-except-self/) | Medium |
-| [0523-continuous-subarray-sum](https://github.com/shreyaslarer/dsapractise/tree/main/0523-continuous-subarray-sum/) | Medium |
-| [0560-subarray-sum-equals-k](https://github.com/shreyaslarer/dsapractise/tree/main/0560-subarray-sum-equals-k/) | Medium |
-| [0713-subarray-product-less-than-k](https://github.com/shreyaslarer/dsapractise/tree/main/0713-subarray-product-less-than-k/) | Medium |
-| [0724-find-pivot-index](https://github.com/shreyaslarer/dsapractise/tree/main/0724-find-pivot-index/) | Easy |
-| [1004-max-consecutive-ones-iii](https://github.com/shreyaslarer/dsapractise/tree/main/1004-max-consecutive-ones-iii/) | Medium |
-## Linked List
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0002-add-two-numbers](https://github.com/shreyaslarer/dsapractise/tree/main/0002-add-two-numbers/) | Medium |
-| [0019-remove-nth-node-from-end-of-list](https://github.com/shreyaslarer/dsapractise/tree/main/0019-remove-nth-node-from-end-of-list/) | Medium |
-| [0021-merge-two-sorted-lists](https://github.com/shreyaslarer/dsapractise/tree/main/0021-merge-two-sorted-lists/) | Easy |
-| [0025-reverse-nodes-in-k-group](https://github.com/shreyaslarer/dsapractise/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
-| [0061-rotate-list](https://github.com/shreyaslarer/dsapractise/tree/main/0061-rotate-list/) | Medium |
-| [0083-remove-duplicates-from-sorted-list](https://github.com/shreyaslarer/dsapractise/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
-| [0114-flatten-binary-tree-to-linked-list](https://github.com/shreyaslarer/dsapractise/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
-| [0116-populating-next-right-pointers-in-each-node](https://github.com/shreyaslarer/dsapractise/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
-| [0141-linked-list-cycle](https://github.com/shreyaslarer/dsapractise/tree/main/0141-linked-list-cycle/) | Easy |
-| [0142-linked-list-cycle-ii](https://github.com/shreyaslarer/dsapractise/tree/main/0142-linked-list-cycle-ii/) | Medium |
-| [0160-intersection-of-two-linked-lists](https://github.com/shreyaslarer/dsapractise/tree/main/0160-intersection-of-two-linked-lists/) | Easy |
-| [0206-reverse-linked-list](https://github.com/shreyaslarer/dsapractise/tree/main/0206-reverse-linked-list/) | Easy |
-| [0234-palindrome-linked-list](https://github.com/shreyaslarer/dsapractise/tree/main/0234-palindrome-linked-list/) | Easy |
-| [0237-delete-node-in-a-linked-list](https://github.com/shreyaslarer/dsapractise/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
-| [0876-middle-of-the-linked-list](https://github.com/shreyaslarer/dsapractise/tree/main/0876-middle-of-the-linked-list/) | Easy |
-## Floyd's Cycle Finding Algorithm
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0141-linked-list-cycle](https://github.com/shreyaslarer/dsapractise/tree/main/0141-linked-list-cycle/) | Easy |
-| [0142-linked-list-cycle-ii](https://github.com/shreyaslarer/dsapractise/tree/main/0142-linked-list-cycle-ii/) | Medium |
-| [0202-happy-number](https://github.com/shreyaslarer/dsapractise/tree/main/0202-happy-number/) | Easy |
-## Stack
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0020-valid-parentheses](https://github.com/shreyaslarer/dsapractise/tree/main/0020-valid-parentheses/) | Easy |
-| [0032-longest-valid-parentheses](https://github.com/shreyaslarer/dsapractise/tree/main/0032-longest-valid-parentheses/) | Hard |
-| [0042-trapping-rain-water](https://github.com/shreyaslarer/dsapractise/tree/main/0042-trapping-rain-water/) | Hard |
-| [0084-largest-rectangle-in-histogram](https://github.com/shreyaslarer/dsapractise/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
-| [0094-binary-tree-inorder-traversal](https://github.com/shreyaslarer/dsapractise/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
-| [0114-flatten-binary-tree-to-linked-list](https://github.com/shreyaslarer/dsapractise/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
-| [0144-binary-tree-preorder-traversal](https://github.com/shreyaslarer/dsapractise/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
-| [0145-binary-tree-postorder-traversal](https://github.com/shreyaslarer/dsapractise/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
-| [0234-palindrome-linked-list](https://github.com/shreyaslarer/dsapractise/tree/main/0234-palindrome-linked-list/) | Easy |
-| [0402-remove-k-digits](https://github.com/shreyaslarer/dsapractise/tree/main/0402-remove-k-digits/) | Medium |
-| [0503-next-greater-element-ii](https://github.com/shreyaslarer/dsapractise/tree/main/0503-next-greater-element-ii/) | Medium |
-| [0678-valid-parenthesis-string](https://github.com/shreyaslarer/dsapractise/tree/main/0678-valid-parenthesis-string/) | Medium |
-| [0735-asteroid-collision](https://github.com/shreyaslarer/dsapractise/tree/main/0735-asteroid-collision/) | Medium |
-| [0901-online-stock-span](https://github.com/shreyaslarer/dsapractise/tree/main/0901-online-stock-span/) | Medium |
-## Monotonic Stack
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0042-trapping-rain-water](https://github.com/shreyaslarer/dsapractise/tree/main/0042-trapping-rain-water/) | Hard |
-| [0084-largest-rectangle-in-histogram](https://github.com/shreyaslarer/dsapractise/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
-| [0402-remove-k-digits](https://github.com/shreyaslarer/dsapractise/tree/main/0402-remove-k-digits/) | Medium |
-| [0503-next-greater-element-ii](https://github.com/shreyaslarer/dsapractise/tree/main/0503-next-greater-element-ii/) | Medium |
-| [0901-online-stock-span](https://github.com/shreyaslarer/dsapractise/tree/main/0901-online-stock-span/) | Medium |
-## Greedy
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0011-container-with-most-water](https://github.com/shreyaslarer/dsapractise/tree/main/0011-container-with-most-water/) | Medium |
-| [0055-jump-game](https://github.com/shreyaslarer/dsapractise/tree/main/0055-jump-game/) | Medium |
-| [0402-remove-k-digits](https://github.com/shreyaslarer/dsapractise/tree/main/0402-remove-k-digits/) | Medium |
-| [0455-assign-cookies](https://github.com/shreyaslarer/dsapractise/tree/main/0455-assign-cookies/) | Easy |
-| [0678-valid-parenthesis-string](https://github.com/shreyaslarer/dsapractise/tree/main/0678-valid-parenthesis-string/) | Medium |
-| [0680-valid-palindrome-ii](https://github.com/shreyaslarer/dsapractise/tree/main/0680-valid-palindrome-ii/) | Easy |
-| [0860-lemonade-change](https://github.com/shreyaslarer/dsapractise/tree/main/0860-lemonade-change/) | Easy |
-## Quicksort
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0455-assign-cookies](https://github.com/shreyaslarer/dsapractise/tree/main/0455-assign-cookies/) | Easy |
-## String
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0003-longest-substring-without-repeating-characters](https://github.com/shreyaslarer/dsapractise/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
-| [0020-valid-parentheses](https://github.com/shreyaslarer/dsapractise/tree/main/0020-valid-parentheses/) | Easy |
-| [0032-longest-valid-parentheses](https://github.com/shreyaslarer/dsapractise/tree/main/0032-longest-valid-parentheses/) | Hard |
-| [0125-valid-palindrome](https://github.com/shreyaslarer/dsapractise/tree/main/0125-valid-palindrome/) | Easy |
-| [0131-palindrome-partitioning](https://github.com/shreyaslarer/dsapractise/tree/main/0131-palindrome-partitioning/) | Medium |
-| [0257-binary-tree-paths](https://github.com/shreyaslarer/dsapractise/tree/main/0257-binary-tree-paths/) | Easy |
-| [0402-remove-k-digits](https://github.com/shreyaslarer/dsapractise/tree/main/0402-remove-k-digits/) | Medium |
-| [0438-find-all-anagrams-in-a-string](https://github.com/shreyaslarer/dsapractise/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
-| [0647-palindromic-substrings](https://github.com/shreyaslarer/dsapractise/tree/main/0647-palindromic-substrings/) | Medium |
-| [0678-valid-parenthesis-string](https://github.com/shreyaslarer/dsapractise/tree/main/0678-valid-parenthesis-string/) | Medium |
-| [0680-valid-palindrome-ii](https://github.com/shreyaslarer/dsapractise/tree/main/0680-valid-palindrome-ii/) | Easy |
-## Backtracking
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0046-permutations](https://github.com/shreyaslarer/dsapractise/tree/main/0046-permutations/) | Medium |
-| [0131-palindrome-partitioning](https://github.com/shreyaslarer/dsapractise/tree/main/0131-palindrome-partitioning/) | Medium |
-| [0257-binary-tree-paths](https://github.com/shreyaslarer/dsapractise/tree/main/0257-binary-tree-paths/) | Easy |
-## Newton's Method
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0069-sqrtx](https://github.com/shreyaslarer/dsapractise/tree/main/0069-sqrtx/) | Easy |
-## Sliding Window
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0003-longest-substring-without-repeating-characters](https://github.com/shreyaslarer/dsapractise/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
-| [0209-minimum-size-subarray-sum](https://github.com/shreyaslarer/dsapractise/tree/main/0209-minimum-size-subarray-sum/) | Medium |
-| [0239-sliding-window-maximum](https://github.com/shreyaslarer/dsapractise/tree/main/0239-sliding-window-maximum/) | Hard |
-| [0438-find-all-anagrams-in-a-string](https://github.com/shreyaslarer/dsapractise/tree/main/0438-find-all-anagrams-in-a-string/) | Medium |
-| [0713-subarray-product-less-than-k](https://github.com/shreyaslarer/dsapractise/tree/main/0713-subarray-product-less-than-k/) | Medium |
-| [0904-fruit-into-baskets](https://github.com/shreyaslarer/dsapractise/tree/main/0904-fruit-into-baskets/) | Medium |
-| [0992-subarrays-with-k-different-integers](https://github.com/shreyaslarer/dsapractise/tree/main/0992-subarrays-with-k-different-integers/) | Hard |
-| [1004-max-consecutive-ones-iii](https://github.com/shreyaslarer/dsapractise/tree/main/1004-max-consecutive-ones-iii/) | Medium |
-## Queue
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0239-sliding-window-maximum](https://github.com/shreyaslarer/dsapractise/tree/main/0239-sliding-window-maximum/) | Hard |
-## Heap (Priority Queue)
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0239-sliding-window-maximum](https://github.com/shreyaslarer/dsapractise/tree/main/0239-sliding-window-maximum/) | Hard |
-## Monotonic Queue
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0239-sliding-window-maximum](https://github.com/shreyaslarer/dsapractise/tree/main/0239-sliding-window-maximum/) | Hard |
-## Range Minimum/Maximum Query
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0084-largest-rectangle-in-histogram](https://github.com/shreyaslarer/dsapractise/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
-| [0239-sliding-window-maximum](https://github.com/shreyaslarer/dsapractise/tree/main/0239-sliding-window-maximum/) | Hard |
-## Bracket Sequences
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0020-valid-parentheses](https://github.com/shreyaslarer/dsapractise/tree/main/0020-valid-parentheses/) | Easy |
-| [0032-longest-valid-parentheses](https://github.com/shreyaslarer/dsapractise/tree/main/0032-longest-valid-parentheses/) | Hard |
-| [0678-valid-parenthesis-string](https://github.com/shreyaslarer/dsapractise/tree/main/0678-valid-parenthesis-string/) | Medium |
-## Simulation
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0735-asteroid-collision](https://github.com/shreyaslarer/dsapractise/tree/main/0735-asteroid-collision/) | Medium |
-## Design
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0901-online-stock-span](https://github.com/shreyaslarer/dsapractise/tree/main/0901-online-stock-span/) | Medium |
-## Data Stream
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0901-online-stock-span](https://github.com/shreyaslarer/dsapractise/tree/main/0901-online-stock-span/) | Medium |
-## Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0094-binary-tree-inorder-traversal](https://github.com/shreyaslarer/dsapractise/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
-| [0098-validate-binary-search-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0098-validate-binary-search-tree/) | Medium |
-| [0099-recover-binary-search-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0099-recover-binary-search-tree/) | Medium |
-| [0100-same-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0100-same-tree/) | Easy |
-| [0102-binary-tree-level-order-traversal](https://github.com/shreyaslarer/dsapractise/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
-| [0104-maximum-depth-of-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
-| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
-| [0114-flatten-binary-tree-to-linked-list](https://github.com/shreyaslarer/dsapractise/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
-| [0116-populating-next-right-pointers-in-each-node](https://github.com/shreyaslarer/dsapractise/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
-| [0144-binary-tree-preorder-traversal](https://github.com/shreyaslarer/dsapractise/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
-| [0145-binary-tree-postorder-traversal](https://github.com/shreyaslarer/dsapractise/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
-| [0226-invert-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0226-invert-binary-tree/) | Easy |
-| [0230-kth-smallest-element-in-a-bst](https://github.com/shreyaslarer/dsapractise/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
-| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
-| [0257-binary-tree-paths](https://github.com/shreyaslarer/dsapractise/tree/main/0257-binary-tree-paths/) | Easy |
-| [0543-diameter-of-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0543-diameter-of-binary-tree/) | Easy |
-| [0572-subtree-of-another-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0572-subtree-of-another-tree/) | Easy |
-| [0662-maximum-width-of-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
-| [0700-search-in-a-binary-search-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
-| [0783-minimum-distance-between-bst-nodes](https://github.com/shreyaslarer/dsapractise/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
-## Depth-First Search
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0094-binary-tree-inorder-traversal](https://github.com/shreyaslarer/dsapractise/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
-| [0098-validate-binary-search-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0098-validate-binary-search-tree/) | Medium |
-| [0099-recover-binary-search-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0099-recover-binary-search-tree/) | Medium |
-| [0100-same-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0100-same-tree/) | Easy |
-| [0104-maximum-depth-of-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
-| [0114-flatten-binary-tree-to-linked-list](https://github.com/shreyaslarer/dsapractise/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
-| [0116-populating-next-right-pointers-in-each-node](https://github.com/shreyaslarer/dsapractise/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
-| [0144-binary-tree-preorder-traversal](https://github.com/shreyaslarer/dsapractise/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
-| [0145-binary-tree-postorder-traversal](https://github.com/shreyaslarer/dsapractise/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
-| [0226-invert-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0226-invert-binary-tree/) | Easy |
-| [0230-kth-smallest-element-in-a-bst](https://github.com/shreyaslarer/dsapractise/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
-| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
-| [0257-binary-tree-paths](https://github.com/shreyaslarer/dsapractise/tree/main/0257-binary-tree-paths/) | Easy |
-| [0543-diameter-of-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0543-diameter-of-binary-tree/) | Easy |
-| [0572-subtree-of-another-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0572-subtree-of-another-tree/) | Easy |
-| [0662-maximum-width-of-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
-| [0783-minimum-distance-between-bst-nodes](https://github.com/shreyaslarer/dsapractise/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
-## Binary Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0094-binary-tree-inorder-traversal](https://github.com/shreyaslarer/dsapractise/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
-| [0098-validate-binary-search-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0098-validate-binary-search-tree/) | Medium |
-| [0099-recover-binary-search-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0099-recover-binary-search-tree/) | Medium |
-| [0100-same-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0100-same-tree/) | Easy |
-| [0102-binary-tree-level-order-traversal](https://github.com/shreyaslarer/dsapractise/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
-| [0104-maximum-depth-of-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
-| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
-| [0114-flatten-binary-tree-to-linked-list](https://github.com/shreyaslarer/dsapractise/tree/main/0114-flatten-binary-tree-to-linked-list/) | Medium |
-| [0116-populating-next-right-pointers-in-each-node](https://github.com/shreyaslarer/dsapractise/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
-| [0144-binary-tree-preorder-traversal](https://github.com/shreyaslarer/dsapractise/tree/main/0144-binary-tree-preorder-traversal/) | Easy |
-| [0145-binary-tree-postorder-traversal](https://github.com/shreyaslarer/dsapractise/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
-| [0226-invert-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0226-invert-binary-tree/) | Easy |
-| [0230-kth-smallest-element-in-a-bst](https://github.com/shreyaslarer/dsapractise/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
-| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
-| [0257-binary-tree-paths](https://github.com/shreyaslarer/dsapractise/tree/main/0257-binary-tree-paths/) | Easy |
-| [0543-diameter-of-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0543-diameter-of-binary-tree/) | Easy |
-| [0572-subtree-of-another-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0572-subtree-of-another-tree/) | Easy |
-| [0662-maximum-width-of-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
-| [0700-search-in-a-binary-search-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
-| [0783-minimum-distance-between-bst-nodes](https://github.com/shreyaslarer/dsapractise/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
-## Breadth-First Search
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0100-same-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0100-same-tree/) | Easy |
-| [0102-binary-tree-level-order-traversal](https://github.com/shreyaslarer/dsapractise/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
-| [0104-maximum-depth-of-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
-| [0116-populating-next-right-pointers-in-each-node](https://github.com/shreyaslarer/dsapractise/tree/main/0116-populating-next-right-pointers-in-each-node/) | Medium |
-| [0226-invert-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0226-invert-binary-tree/) | Easy |
-| [0662-maximum-width-of-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0662-maximum-width-of-binary-tree/) | Medium |
-| [0783-minimum-distance-between-bst-nodes](https://github.com/shreyaslarer/dsapractise/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
-| [0994-rotting-oranges](https://github.com/shreyaslarer/dsapractise/tree/main/0994-rotting-oranges/) | Medium |
-## String Matching
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0572-subtree-of-another-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0572-subtree-of-another-tree/) | Easy |
-## Hash Function
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0572-subtree-of-another-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0572-subtree-of-another-tree/) | Easy |
-## DP on Trees
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0543-diameter-of-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0543-diameter-of-binary-tree/) | Easy |
-## Binary Lifting
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
-## Lowest Common Ancestor
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0236-lowest-common-ancestor-of-a-binary-tree/) | Medium |
-## Binary Search Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0098-validate-binary-search-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0098-validate-binary-search-tree/) | Medium |
-| [0099-recover-binary-search-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0099-recover-binary-search-tree/) | Medium |
-| [0108-convert-sorted-array-to-binary-search-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0108-convert-sorted-array-to-binary-search-tree/) | Easy |
-| [0230-kth-smallest-element-in-a-bst](https://github.com/shreyaslarer/dsapractise/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
-| [0700-search-in-a-binary-search-tree](https://github.com/shreyaslarer/dsapractise/tree/main/0700-search-in-a-binary-search-tree/) | Easy |
-| [0783-minimum-distance-between-bst-nodes](https://github.com/shreyaslarer/dsapractise/tree/main/0783-minimum-distance-between-bst-nodes/) | Easy |
-## Pigeonhole Principle
-| Problem Name | Difficulty |
-| ------- | ------- |
-| [0523-continuous-subarray-sum](https://github.com/shreyaslarer/dsapractise/tree/main/0523-continuous-subarray-sum/) | Medium |
-<!---LeetCode Topics End-->
+- **Arrays & hashing:** frequency maps, prefix sums, sorting, in-place updates, rotations, subarrays, and array invariants.
+- **Two pointers & sliding windows:** pair/triplet search, variable and fixed windows, and monotonic-window techniques.
+- **Binary search:** classic search, answer boundaries, rotated arrays, peaks, and matrix search.
+- **Linked lists:** traversal, reversal, merging, cycle detection, two-pointer techniques, and list transformations.
+- **Stacks & queues:** bracket validation, monotonic stacks, next-greater patterns, and queue-based traversal.
+- **Trees:** recursive and iterative traversals, BST operations, level-order traversal, paths, and tree transformations.
+- **Matrices & grids:** matrix rotation, in-place zeroing, matrix search, and breadth-first grid traversal.
+- **Greedy & backtracking:** local-choice strategies, permutations, and palindrome partitioning.
+- **Strings & math:** palindrome checks, substring patterns, number operations, powers, and square roots.
+- **Core implementation practice:** sorting algorithms, hashing and frequency counting, array fundamentals, linked-list operations, and OOP basics.
+
+## Repository map
+
+| Path | What to explore |
+| --- | --- |
+| [`0001-...` numbered folders](0001-two-sum/) | LeetCode solutions; each folder contains a C++ solution and a problem-specific README. |
+| [`Arrays/`](Arrays/) | Array fundamentals, sorting-related array tasks, prefix sums, rotations, and common array patterns. |
+| [`Linked LIst/`](Linked%20LIst/) | Linked-list operations and implementation exercises. |
+| [`Practise/`](Practise/) | Sorting, hashing, maps, arithmetic, powers, and other fundamentals. |
+| [`OOPs/`](OOPs/) | Object-oriented programming practice. |
+| [Written problem notes](#written-problem-notes) | Standalone explanations and problem write-ups. |
+
+## LeetCode problem index
+
+Each problem title links to its solution folder. The folder includes the C++ implementation and its accompanying notes.
+
+| # | Problem | # | Problem | # | Problem |
+| ---: | --- | ---: | --- | ---: | --- |
+| 0001 | [Two Sum](0001-two-sum/) | 0002 | [Add Two Numbers](0002-add-two-numbers/) | 0003 | [Longest Substring Without Repeating Characters](0003-longest-substring-without-repeating-characters/) |
+| 0011 | [Container With Most Water](0011-container-with-most-water/) | 0015 | [3Sum](0015-3sum/) | 0018 | [4Sum](0018-4sum/) |
+| 0019 | [Remove Nth Node From End of List](0019-remove-nth-node-from-end-of-list/) | 0020 | [Valid Parentheses](0020-valid-parentheses/) | 0021 | [Merge Two Sorted Lists](0021-merge-two-sorted-lists/) |
+| 0025 | [Reverse Nodes in k-Group](0025-reverse-nodes-in-k-group/) | 0026 | [Remove Duplicates from Sorted Array](0026-remove-duplicates-from-sorted-array/) | 0031 | [Next Permutation](0031-next-permutation/) |
+| 0032 | [Longest Valid Parentheses](0032-longest-valid-parentheses/) | 0033 | [Search in Rotated Sorted Array](0033-search-in-rotated-sorted-array/) | 0034 | [Find First and Last Position of Element in Sorted Array](0034-find-first-and-last-position-of-element-in-sorted-array/) |
+| 0035 | [Search Insert Position](0035-search-insert-position/) | 0042 | [Trapping Rain Water](0042-trapping-rain-water/) | 0046 | [Permutations](0046-permutations/) |
+| 0048 | [Rotate Image](0048-rotate-image/) | 0050 | [Pow(x, n)](0050-powx-n/) | 0053 | [Maximum Subarray](0053-maximum-subarray/) |
+| 0055 | [Jump Game](0055-jump-game/) | 0057 | [Insert Interval](0057-insert-interval/) | 0061 | [Rotate List](0061-rotate-list/) |
+| 0069 | [Sqrt(x)](0069-sqrtx/) | 0073 | [Set Matrix Zeroes](0073-set-matrix-zeroes/) | 0074 | [Search a 2D Matrix](0074-search-a-2d-matrix/) |
+| 0075 | [Sort Colors](0075-sort-colors/) | 0083 | [Remove Duplicates from Sorted List](0083-remove-duplicates-from-sorted-list/) | 0084 | [Largest Rectangle in Histogram](0084-largest-rectangle-in-histogram/) |
+| 0088 | [Merge Sorted Array](0088-merge-sorted-array/) | 0094 | [Binary Tree Inorder Traversal](0094-binary-tree-inorder-traversal/) | 0098 | [Validate Binary Search Tree](0098-validate-binary-search-tree/) |
+| 0099 | [Recover Binary Search Tree](0099-recover-binary-search-tree/) | 0100 | [Same Tree](0100-same-tree/) | 0102 | [Binary Tree Level Order Traversal](0102-binary-tree-level-order-traversal/) |
+| 0104 | [Maximum Depth of Binary Tree](0104-maximum-depth-of-binary-tree/) | 0108 | [Convert Sorted Array to Binary Search Tree](0108-convert-sorted-array-to-binary-search-tree/) | 0114 | [Flatten Binary Tree to Linked List](0114-flatten-binary-tree-to-linked-list/) |
+| 0116 | [Populating Next Right Pointers in Each Node](0116-populating-next-right-pointers-in-each-node/) | 0118 | [Pascal's Triangle](0118-pascals-triangle/) | 0121 | [Best Time to Buy and Sell Stock](0121-best-time-to-buy-and-sell-stock/) |
+| 0125 | [Valid Palindrome](0125-valid-palindrome/) | 0128 | [Longest Consecutive Sequence](0128-longest-consecutive-sequence/) | 0131 | [Palindrome Partitioning](0131-palindrome-partitioning/) |
+| 0141 | [Linked List Cycle](0141-linked-list-cycle/) | 0142 | [Linked List Cycle II](0142-linked-list-cycle-ii/) | 0144 | [Binary Tree Preorder Traversal](0144-binary-tree-preorder-traversal/) |
+| 0145 | [Binary Tree Postorder Traversal](0145-binary-tree-postorder-traversal/) | 0153 | [Find Minimum in Rotated Sorted Array](0153-find-minimum-in-rotated-sorted-array/) | 0160 | [Intersection of Two Linked Lists](0160-intersection-of-two-linked-lists/) |
+| 0162 | [Find Peak Element](0162-find-peak-element/) | 0167 | [Two Sum II - Input Array Is Sorted](0167-two-sum-ii-input-array-is-sorted/) | 0169 | [Majority Element](0169-majority-element/) |
+| 0189 | [Rotate Array](0189-rotate-array/) | 0202 | [Happy Number](0202-happy-number/) | 0206 | [Reverse Linked List](0206-reverse-linked-list/) |
+| 0209 | [Minimum Size Subarray Sum](0209-minimum-size-subarray-sum/) | 0226 | [Invert Binary Tree](0226-invert-binary-tree/) | 0229 | [Majority Element II](0229-majority-element-ii/) |
+| 0230 | [Kth Smallest Element in a BST](0230-kth-smallest-element-in-a-bst/) | 0234 | [Palindrome Linked List](0234-palindrome-linked-list/) | 0236 | [Lowest Common Ancestor of a Binary Tree](0236-lowest-common-ancestor-of-a-binary-tree/) |
+| 0237 | [Delete Node in a Linked List](0237-delete-node-in-a-linked-list/) | 0238 | [Product of Array Except Self](0238-product-of-array-except-self/) | 0239 | [Sliding Window Maximum](0239-sliding-window-maximum/) |
+| 0257 | [Binary Tree Paths](0257-binary-tree-paths/) | 0283 | [Move Zeroes](0283-move-zeroes/) | 0287 | [Find the Duplicate Number](0287-find-the-duplicate-number/) |
+| 0402 | [Remove K Digits](0402-remove-k-digits/) | 0438 | [Find All Anagrams in a String](0438-find-all-anagrams-in-a-string/) | 0455 | [Assign Cookies](0455-assign-cookies/) |
+| 0485 | [Max Consecutive Ones](0485-max-consecutive-ones/) | 0503 | [Next Greater Element II](0503-next-greater-element-ii/) | 0523 | [Continuous Subarray Sum](0523-continuous-subarray-sum/) |
+| 0540 | [Single Element in a Sorted Array](0540-single-element-in-a-sorted-array/) | 0543 | [Diameter of Binary Tree](0543-diameter-of-binary-tree/) | 0560 | [Subarray Sum Equals K](0560-subarray-sum-equals-k/) |
+| 0572 | [Subtree of Another Tree](0572-subtree-of-another-tree/) | 0647 | [Palindromic Substrings](0647-palindromic-substrings/) | 0662 | [Maximum Width of Binary Tree](0662-maximum-width-of-binary-tree/) |
+| 0678 | [Valid Parenthesis String](0678-valid-parenthesis-string/) | 0680 | [Valid Palindrome II](0680-valid-palindrome-ii/) | 0700 | [Search in a Binary Search Tree](0700-search-in-a-binary-search-tree/) |
+| 0704 | [Binary Search](0704-binary-search/) | 0713 | [Subarray Product Less Than K](0713-subarray-product-less-than-k/) | 0724 | [Find Pivot Index](0724-find-pivot-index/) |
+| 0735 | [Asteroid Collision](0735-asteroid-collision/) | 0783 | [Minimum Distance Between BST Nodes](0783-minimum-distance-between-bst-nodes/) | 0860 | [Lemonade Change](0860-lemonade-change/) |
+| 0876 | [Middle of the Linked List](0876-middle-of-the-linked-list/) | 0901 | [Online Stock Span](0901-online-stock-span/) | 0904 | [Fruit Into Baskets](0904-fruit-into-baskets/) |
+| 0992 | [Subarrays with K Different Integers](0992-subarrays-with-k-different-integers/) | 0994 | [Rotting Oranges](0994-rotting-oranges/) | 1004 | [Max Consecutive Ones III](1004-max-consecutive-ones-iii/) |
+| 2965 | [Find Missing and Repeated Values](2965-find-missing-and-repeated-values/) |  |  |  |  |
+
+## Additional practice
+
+Beyond the numbered problem set, the repository contains hands-on implementations and exercises, including:
+
+- **Array fundamentals:** linear search, largest and second-largest elements, array unions/intersections, rotations, sorting, prefix sums, and subarray exercises in [`Arrays/`](Arrays/).
+- **Sorting implementations:** bubble, insertion, selection, merge, and quicksort in [`Practise/`](Practise/).
+- **Hashing and maps:** character/integer hashing and frequency counting in [`Practise/`](Practise/).
+- **Math fundamentals:** integer division, modulo, powers, sums, and square-root exercises in [`Practise/`](Practise/).
+- **Linked-list fundamentals:** reversing, finding the middle, and deleting from the end in [`Linked LIst/`](Linked%20LIst/).
+- **OOP fundamentals:** examples in [`OOPs/`](OOPs/).
+
+## Written problem notes
+
+- [Binary Tree Representation](Binary%20Tree%20Representation.md)
+- [Maximum Meetings in One Room](Maximum%20Meetings%20in%20One%20Room.md)
+- [Pair Sum in Sorted Doubly Linked List](Pair%20Sum%20in%20Sorted%20Doubly%20Linked%20List.md)
+- [Transform to Sum Tree](Transform%20to%20Sum%20Tree.md)
+
+## Working with the code
+
+The numbered LeetCode files are written in judge-ready C++ format; standalone exercises can be compiled with a local C++ compiler. For example:
+
+```bash
+g++ -std=c++17 Practise/quicksort.cpp -o quicksort
+./quicksort
+```
+
+Individual problem folders contain the solution and problem-specific notes. Use those notes to review the approach and any recorded complexity details.
+
+---
+
+<div align="center">
+
+**Built one problem at a time.**  
+[Browse the repository](https://github.com/shreyaslarer/dsapractise) · [View my GitHub profile](https://github.com/shreyaslarer)
+
+</div>
