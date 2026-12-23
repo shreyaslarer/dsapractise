@@ -137,4 +137,12 @@ Individual problem folders contain the solution and problem-specific notes. Use 
 | [1148-article-views-i](https://github.com/shreyaslarer/dsapractise/tree/main/1148-article-views-i/) | Easy |
 | [1683-invalid-tweets](https://github.com/shreyaslarer/dsapractise/tree/main/1683-invalid-tweets/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/shreyaslarer/dsapractise/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
+## Array
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1929-concatenation-of-array](https://github.com/shreyaslarer/dsapractise/tree/main/1929-concatenation-of-array/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1929-concatenation-of-array](https://github.com/shreyaslarer/dsapractise/tree/main/1929-concatenation-of-array/) | Easy |
 <!---LeetCode Topics End-->
