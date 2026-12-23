@@ -126,3 +126,11 @@ Individual problem folders contain the solution and problem-specific notes. Use 
 [Browse the repository](https://github.com/shreyaslarer/dsapractise) · [View my GitHub profile](https://github.com/shreyaslarer)
 
 </div>
+
+<!---LeetCode Topics Start-->
+# LeetCode Topics
+## Database
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1757-recyclable-and-low-fat-products](https://github.com/shreyaslarer/dsapractise/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
+<!---LeetCode Topics End-->
