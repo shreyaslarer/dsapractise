@@ -132,5 +132,6 @@ Individual problem folders contain the solution and problem-specific notes. Use 
 ## Database
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0584-find-customer-referee](https://github.com/shreyaslarer/dsapractise/tree/main/0584-find-customer-referee/) | Easy |
 | [1757-recyclable-and-low-fat-products](https://github.com/shreyaslarer/dsapractise/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 <!---LeetCode Topics End-->
