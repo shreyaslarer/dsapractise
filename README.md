@@ -134,6 +134,7 @@ Individual problem folders contain the solution and problem-specific notes. Use 
 | ------- | ------- |
 | [0584-find-customer-referee](https://github.com/shreyaslarer/dsapractise/tree/main/0584-find-customer-referee/) | Easy |
 | [0595-big-countries](https://github.com/shreyaslarer/dsapractise/tree/main/0595-big-countries/) | Easy |
+| [1068-product-sales-analysis-i](https://github.com/shreyaslarer/dsapractise/tree/main/1068-product-sales-analysis-i/) | Easy |
 | [1148-article-views-i](https://github.com/shreyaslarer/dsapractise/tree/main/1148-article-views-i/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/shreyaslarer/dsapractise/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1683-invalid-tweets](https://github.com/shreyaslarer/dsapractise/tree/main/1683-invalid-tweets/) | Easy |
