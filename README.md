@@ -190,6 +190,7 @@ Individual problem folders contain the solution and problem-specific notes. Use 
 | ------- | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shreyaslarer/dsapractise/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/shreyaslarer/dsapractise/tree/main/0225-implement-stack-using-queues/) | Easy |
+| [0232-implement-queue-using-stacks](https://github.com/shreyaslarer/dsapractise/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0636-exclusive-time-of-functions](https://github.com/shreyaslarer/dsapractise/tree/main/0636-exclusive-time-of-functions/) | Medium |
 | [0739-daily-temperatures](https://github.com/shreyaslarer/dsapractise/tree/main/0739-daily-temperatures/) | Medium |
 | [1441-build-an-array-with-stack-operations](https://github.com/shreyaslarer/dsapractise/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
@@ -204,10 +205,12 @@ Individual problem folders contain the solution and problem-specific notes. Use 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/shreyaslarer/dsapractise/tree/main/0225-implement-stack-using-queues/) | Easy |
+| [0232-implement-queue-using-stacks](https://github.com/shreyaslarer/dsapractise/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/shreyaslarer/dsapractise/tree/main/1700-number-of-students-unable-to-eat-lunch/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/shreyaslarer/dsapractise/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/shreyaslarer/dsapractise/tree/main/0225-implement-stack-using-queues/) | Easy |
+| [0232-implement-queue-using-stacks](https://github.com/shreyaslarer/dsapractise/tree/main/0232-implement-queue-using-stacks/) | Easy |
 <!---LeetCode Topics End-->
