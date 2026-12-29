@@ -222,4 +222,8 @@ Individual problem folders contain the solution and problem-specific notes. Use 
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/shreyaslarer/dsapractise/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
 | [1046-last-stone-weight](https://github.com/shreyaslarer/dsapractise/tree/main/1046-last-stone-weight/) | Easy |
 | [1354-construct-target-array-with-multiple-sums](https://github.com/shreyaslarer/dsapractise/tree/main/1354-construct-target-array-with-multiple-sums/) | Hard |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0520-detect-capital](https://github.com/shreyaslarer/dsapractise/tree/main/0520-detect-capital/) | Easy |
 <!---LeetCode Topics End-->
