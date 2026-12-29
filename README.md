@@ -143,6 +143,7 @@ Individual problem folders contain the solution and problem-specific notes. Use 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shreyaslarer/dsapractise/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/shreyaslarer/dsapractise/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/shreyaslarer/dsapractise/tree/main/0448-find-all-numbers-disappeared-in-an-array/) | Easy |
 | [0485-max-consecutive-ones](https://github.com/shreyaslarer/dsapractise/tree/main/0485-max-consecutive-ones/) | Easy |
 | [0636-exclusive-time-of-functions](https://github.com/shreyaslarer/dsapractise/tree/main/0636-exclusive-time-of-functions/) | Medium |
@@ -217,5 +218,6 @@ Individual problem folders contain the solution and problem-specific notes. Use 
 ## Heap (Priority Queue)
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/shreyaslarer/dsapractise/tree/main/0373-find-k-pairs-with-smallest-sums/) | Medium |
 | [1046-last-stone-weight](https://github.com/shreyaslarer/dsapractise/tree/main/1046-last-stone-weight/) | Easy |
 <!---LeetCode Topics End-->
