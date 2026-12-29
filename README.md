@@ -148,6 +148,7 @@ Individual problem folders contain the solution and problem-specific notes. Use 
 | [0636-exclusive-time-of-functions](https://github.com/shreyaslarer/dsapractise/tree/main/0636-exclusive-time-of-functions/) | Medium |
 | [0645-set-mismatch](https://github.com/shreyaslarer/dsapractise/tree/main/0645-set-mismatch/) | Easy |
 | [0739-daily-temperatures](https://github.com/shreyaslarer/dsapractise/tree/main/0739-daily-temperatures/) | Medium |
+| [1046-last-stone-weight](https://github.com/shreyaslarer/dsapractise/tree/main/1046-last-stone-weight/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/shreyaslarer/dsapractise/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1441-build-an-array-with-stack-operations](https://github.com/shreyaslarer/dsapractise/tree/main/1441-build-an-array-with-stack-operations/) | Medium |
 | [1470-shuffle-the-array](https://github.com/shreyaslarer/dsapractise/tree/main/1470-shuffle-the-array/) | Easy |
@@ -213,4 +214,8 @@ Individual problem folders contain the solution and problem-specific notes. Use 
 | ------- | ------- |
 | [0225-implement-stack-using-queues](https://github.com/shreyaslarer/dsapractise/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/shreyaslarer/dsapractise/tree/main/0232-implement-queue-using-stacks/) | Easy |
+## Heap (Priority Queue)
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1046-last-stone-weight](https://github.com/shreyaslarer/dsapractise/tree/main/1046-last-stone-weight/) | Easy |
 <!---LeetCode Topics End-->
