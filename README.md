@@ -225,5 +225,6 @@ Individual problem folders contain the solution and problem-specific notes. Use 
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0482-license-key-formatting](https://github.com/shreyaslarer/dsapractise/tree/main/0482-license-key-formatting/) | Easy |
 | [0520-detect-capital](https://github.com/shreyaslarer/dsapractise/tree/main/0520-detect-capital/) | Easy |
 <!---LeetCode Topics End-->
