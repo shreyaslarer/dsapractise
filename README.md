@@ -227,4 +227,5 @@ Individual problem folders contain the solution and problem-specific notes. Use 
 | ------- | ------- |
 | [0482-license-key-formatting](https://github.com/shreyaslarer/dsapractise/tree/main/0482-license-key-formatting/) | Easy |
 | [0520-detect-capital](https://github.com/shreyaslarer/dsapractise/tree/main/0520-detect-capital/) | Easy |
+| [0831-masking-personal-information](https://github.com/shreyaslarer/dsapractise/tree/main/0831-masking-personal-information/) | Medium |
 <!---LeetCode Topics End-->
