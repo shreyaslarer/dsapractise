@@ -225,7 +225,20 @@ Individual problem folders contain the solution and problem-specific notes. Use 
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0459-repeated-substring-pattern](https://github.com/shreyaslarer/dsapractise/tree/main/0459-repeated-substring-pattern/) | Easy |
 | [0482-license-key-formatting](https://github.com/shreyaslarer/dsapractise/tree/main/0482-license-key-formatting/) | Easy |
 | [0520-detect-capital](https://github.com/shreyaslarer/dsapractise/tree/main/0520-detect-capital/) | Easy |
 | [0831-masking-personal-information](https://github.com/shreyaslarer/dsapractise/tree/main/0831-masking-personal-information/) | Medium |
+## String Matching
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0459-repeated-substring-pattern](https://github.com/shreyaslarer/dsapractise/tree/main/0459-repeated-substring-pattern/) | Easy |
+## Z Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0459-repeated-substring-pattern](https://github.com/shreyaslarer/dsapractise/tree/main/0459-repeated-substring-pattern/) | Easy |
+## Knuth–Morris–Pratt Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0459-repeated-substring-pattern](https://github.com/shreyaslarer/dsapractise/tree/main/0459-repeated-substring-pattern/) | Easy |
 <!---LeetCode Topics End-->
